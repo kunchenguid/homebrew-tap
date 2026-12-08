@@ -1,6 +1,6 @@
 cask "firstmate-3000@alpha" do
-  version "0.8.17-alpha.142"
-  sha256 "70d81bc1f6aea17bc68d0ec442acd838b6b0aa8c0d24394911055c7aa50d960d"
+  version "0.8.17-alpha.144"
+  sha256 "53ec8e2cad72a9fa08c86bbf02b37d70a32ded61cb133d8c297d27dbc81e1173"
 
   url "https://github.com/kunchenguid/homebrew-tap/releases/download/firstmate-3000-alpha-v#{version}/Infinitary-#{version}-universal.zip"
   name "Infinitary Alpha"
@@ -57,21 +57,21 @@ cask "firstmate-3000@alpha" do
     next. It runs entirely on your Mac against the subscriptions you already pay
     for. It sends back two things. The first is anonymous diagnostics: a fixed
     set of usage events - the app opening, a first mate turn finishing or
-    failing, and how far first-time setup has come, plus, from an iPhone or iPad
-    paired to it, the phone app opening, being set up, sending a message and
-    answering a card - each with the app version and a random install ID that is
-    tied to nothing about you and resets whenever Diagnostics is turned off and
-    back on, and never anything you typed, so Infinitary Labs, Inc. can see how
-    many people use the alpha and where setup gets stuck; the app tells you on
-    its first launch, and the Diagnostics switch in Settings turns it off. The
-    second goes whatever Diagnostics says: a copy that checks Infinitary’s
-    download server for updates also tells Infinitary Labs, Inc. on that check
-    whether it already checked that day and that month, with no ID, so it can
-    count the computers using Infinitary. MIT-licensed builds include their
-    license in the app bundle. The public home for Infinitary’s source code and
-    releases is https://github.com/infinitary-labs/infinitary-apps. The privacy
-    policy is at https://getinfinitary.com/privacy. Feedback is welcome on
-    Discord: https://discord.gg/Wsy2NpnZDu
+    failing, and how far first-time setup has come, plus, from an iPhone, iPad
+    or Android phone paired to it, the phone app opening, being set up, sending
+    a message and answering a card - each with the app version and a random
+    install ID that is tied to nothing about you and resets whenever Diagnostics
+    is turned off and back on, and never anything you typed, so Infinitary Labs,
+    Inc. can see how many people use the alpha and where setup gets stuck; the
+    app tells you on its first launch, and the Diagnostics switch in Settings
+    turns it off. The second goes whatever Diagnostics says: a copy that checks
+    Infinitary’s download server for updates also tells Infinitary Labs, Inc. on
+    that check whether it already checked that day and that month, with no ID,
+    so it can count the computers using Infinitary. MIT-licensed builds include
+    their license in the app bundle. The public home for Infinitary’s source
+    code and releases is https://github.com/infinitary-labs/infinitary-apps. The
+    privacy policy is at https://getinfinitary.com/privacy. Feedback is welcome
+    on Discord: https://discord.gg/Wsy2NpnZDu
 
     This is the alpha channel: new versions sooner, with lighter checks,
     and every newer stable version too. To return to the stable channel,
