@@ -1,6 +1,6 @@
 cask "firstmate-3000@alpha" do
-  version "0.8.18-alpha.157"
-  sha256 "f7dfea2e0926990d5c48a7d6bfac582b97a105b531b33134ca5dee2875808fe0"
+  version "0.8.18-alpha.158"
+  sha256 "2d0f6b11b8df7d2e563e96466f0923a5a7856c582bdf94333f0c997051959b87"
 
   url "https://github.com/kunchenguid/homebrew-tap/releases/download/firstmate-3000-alpha-v#{version}/Infinitary-#{version}-universal.zip"
   name "Infinitary Alpha"
@@ -59,9 +59,10 @@ cask "firstmate-3000@alpha" do
     set of usage events - the app opening, a first mate turn finishing or
     failing, and how far first-time setup has come, plus, from an iPhone, iPad
     or Android phone paired to it, the phone app opening, being set up, sending
-    a message and answering a card - each with the app version and a random
-    install ID that is tied to nothing about you and resets whenever Diagnostics
-    is turned off and back on, and never anything you typed, so Infinitary Labs,
+    a message and answering a card, and from an Android phone the quality level
+    its crew scene settled at - each with the app version and a random install
+    ID that is tied to nothing about you and resets whenever Diagnostics is
+    turned off and back on, and never anything you typed, so Infinitary Labs,
     Inc. can see how many people use the alpha and where setup gets stuck; the
     app tells you on its first launch, and the Diagnostics switch in Settings
     turns it off. The second goes whatever Diagnostics says: a copy that checks
