@@ -1,8 +1,8 @@
 cask "firstmate-3000@alpha" do
-  version "0.8.17"
-  sha256 "7bf236b8fe29ade451129cc310a9180725f0e3b87433e5b75adcce78ff544739"
+  version "0.8.18-alpha.155"
+  sha256 "2c28d2e12a61c5c079212e9b86851571471c716185e21b83adb81c1ba4c27fd8"
 
-  url "https://github.com/kunchenguid/homebrew-tap/releases/download/firstmate-3000-v#{version}/Infinitary-#{version}-universal.zip"
+  url "https://github.com/kunchenguid/homebrew-tap/releases/download/firstmate-3000-alpha-v#{version}/Infinitary-#{version}-universal.zip"
   name "Infinitary Alpha"
   desc "Calm desktop first mate that runs AI crew on your own subscriptions"
   homepage "https://getinfinitary.com/"
