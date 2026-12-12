@@ -1,6 +1,6 @@
 cask "pi-launcher" do
-  version "1.2.26"
-  sha256 "0fe00beb956dfdbba1d1cff867de4fb899dfb011f65ef1ac9da988e786696900"
+  version "1.2.27"
+  sha256 "741e1e4de7ce83f9523f8a29426b74f3eabda54f9a6b110e0e1ae66798c18a46"
 
   url "https://github.com/kunchenguid/pi-launcher/releases/download/v#{version}/Pi-Launcher-#{version}.zip"
   name "Pi Launcher"
