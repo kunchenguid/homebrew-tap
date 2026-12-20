@@ -1,6 +1,6 @@
 cask "firstmate-3000" do
-  version "0.8.19"
-  sha256 "f9407bbef64e584c21a8bd60a1050bd24de286090d811a10a79f211407aa6894"
+  version "0.8.20"
+  sha256 "c64bf4df79c9df772f2b6b65026104d05218b0a80f043d2673a121b8cf6eaf86"
 
   url "https://github.com/kunchenguid/homebrew-tap/releases/download/firstmate-3000-v#{version}/Infinitary-#{version}-universal.zip"
   name "Infinitary"
@@ -55,7 +55,7 @@ cask "firstmate-3000" do
     Infinitary is in alpha: a pre-release build, provided as is, with no
     warranty and no promise that anything stays stable from one build to the
     next. It runs entirely on your Mac against the subscriptions you already pay
-    for. It sends back two things. The first is anonymous diagnostics: a fixed
+    for. It sends back three things. The first is anonymous diagnostics: a fixed
     set of usage events - the app opening, a first mate turn finishing or
     failing, and how far first-time setup has come, plus, from an iPhone, iPad
     or Android phone paired to it, the phone app opening, being set up, sending
@@ -68,11 +68,17 @@ cask "firstmate-3000" do
     turns it off. The second goes whatever Diagnostics says: a copy that checks
     Infinitary’s download server for updates also tells Infinitary Labs, Inc. on
     that check whether it already checked that day and that month, with no ID,
-    so it can count the computers using Infinitary. MIT-licensed builds include
-    their license in the app bundle. The public home for Infinitary’s source
-    code and releases is https://github.com/infinitary-labs/infinitary-apps. The
-    privacy policy is at https://getinfinitary.com/privacy. Feedback is welcome
-    on Discord: https://discord.gg/Wsy2NpnZDu
+    so it can count the computers using Infinitary. The third goes only when you
+    send it: Report on a paired phone tells Infinitary Labs, Inc. that a model
+    wrote something offensive or harmful, with the reason you pick, whether it
+    was a card or a reply, whether your first mate or a crewmate wrote it, the
+    kind of model, the phone's kind and the app version, under a random ID made
+    for that report alone, and never the words or your work. MIT-licensed builds
+    include their license in the app bundle. The public home for Infinitary’s
+    source code and releases is
+    https://github.com/infinitary-labs/infinitary-apps. The privacy policy is at
+    https://getinfinitary.com/privacy. Feedback is welcome on Discord:
+    https://discord.gg/Wsy2NpnZDu
 
     This is the stable channel. To get new versions sooner, with lighter
     checks, switch to the alpha channel; your saved work stays in place:
