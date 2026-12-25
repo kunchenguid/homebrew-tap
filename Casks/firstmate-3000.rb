@@ -1,6 +1,6 @@
 cask "firstmate-3000" do
-  version "0.8.20"
-  sha256 "c64bf4df79c9df772f2b6b65026104d05218b0a80f043d2673a121b8cf6eaf86"
+  version "0.8.21"
+  sha256 "21e5e3b841d1ce759a970582a61743563e6650d2037a2f8851cb7cc7d4d87f37"
 
   url "https://github.com/kunchenguid/homebrew-tap/releases/download/firstmate-3000-v#{version}/Infinitary-#{version}-universal.zip"
   name "Infinitary"
@@ -57,25 +57,25 @@ cask "firstmate-3000" do
     next. It runs entirely on your Mac against the subscriptions you already pay
     for. It sends back three things. The first is anonymous diagnostics: a fixed
     set of usage events - the app opening, a first mate turn finishing or
-    failing, and how far first-time setup has come, plus, from an iPhone, iPad
-    or Android phone paired to it, the phone app opening, being set up, sending
-    a message and answering a card, and from an Android phone the quality level
-    its crew scene settled at - each with the app version and a random install
-    ID that is tied to nothing about you and resets whenever Diagnostics is
-    turned off and back on, and never anything you typed, so Infinitary Labs,
-    Inc. can see how many people use the alpha and where setup gets stuck; the
-    app tells you on its first launch, and the Diagnostics switch in Settings
-    turns it off. The second goes whatever Diagnostics says: a copy that checks
-    Infinitary’s download server for updates also tells Infinitary Labs, Inc. on
-    that check whether it already checked that day and that month, with no ID,
-    so it can count the computers using Infinitary. The third goes only when you
-    send it: Report on a paired phone tells Infinitary Labs, Inc. that a model
-    wrote something offensive or harmful, with the reason you pick, whether it
-    was a card or a reply, whether your first mate or a crewmate wrote it, the
-    kind of model, the phone's kind and the app version, under a random ID made
-    for that report alone, and never the words or your work. MIT-licensed builds
-    include their license in the app bundle. The public home for Infinitary’s
-    source code and releases is
+    failing, a card being shared as a link, and how far first-time setup has
+    come, plus, from an iPhone, iPad or Android phone paired to it, the phone
+    app opening, being set up, sending a message and answering a card, and from
+    an Android phone the quality level its crew scene settled at - each with the
+    app version and a random install ID that is tied to nothing about you and
+    resets whenever Diagnostics is turned off and back on, and never anything
+    you typed, so Infinitary Labs, Inc. can see how many people use the alpha
+    and where setup gets stuck; the app tells you on its first launch, and the
+    Diagnostics switch in Settings turns it off. The second goes whatever
+    Diagnostics says: a copy that checks Infinitary’s download server for
+    updates also tells Infinitary Labs, Inc. on that check whether it already
+    checked that day and that month, with no ID, so it can count the computers
+    using Infinitary. The third goes only when you send it: Report on a paired
+    phone tells Infinitary Labs, Inc. that a model wrote something offensive or
+    harmful, with the reason you pick, whether it was a card or a reply, whether
+    your first mate or a crewmate wrote it, the kind of model, the phone's kind
+    and the app version, under a random ID made for that report alone, and never
+    the words or your work. MIT-licensed builds include their license in the app
+    bundle. The public home for Infinitary’s source code and releases is
     https://github.com/infinitary-labs/infinitary-apps. The privacy policy is at
     https://getinfinitary.com/privacy. Feedback is welcome on Discord:
     https://discord.gg/Wsy2NpnZDu
