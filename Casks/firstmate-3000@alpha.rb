@@ -1,6 +1,6 @@
 cask "firstmate-3000@alpha" do
-  version "0.8.23-alpha.276"
-  sha256 "6b9a377f7a05731374172beb51672446b48f999860e80601faa17d063fab72b1"
+  version "0.8.23-alpha.277"
+  sha256 "e6de9de307b0cc1d011fb28f450f9f8783eacef3d56e55d929a1deab106b479b"
 
   url "https://github.com/kunchenguid/homebrew-tap/releases/download/firstmate-3000-alpha-v#{version}/Infinitary-#{version}-universal.zip"
   name "Infinitary Alpha"
